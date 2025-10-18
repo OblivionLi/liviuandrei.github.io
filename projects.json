@@ -1,0 +1,431 @@
+[
+  {
+    "category": "JAVA",
+    "title": "Finance Management",
+    "description": "This finance management app provides robust user authentication and allows users to track their incomes and expenses efficiently.",
+    "tools": [
+      "Java",
+      "Spring Boot",
+      "TypeScript",
+      "Docker",
+      "MySQL"
+    ],
+    "liveLink": "#",
+    "repoLink": "https://github.com/OblivionLi/financemanagement"
+  },
+  {
+    "category": "JAVA",
+    "title": "RPG RTS Hero Simulation",
+    "description": "RPG RTS Hero Simulation: A comprehensive project featuring hero creation, inventory management, troop attributes, and intricate combat systems. It's a fully-fledged backend for a hero-based RTS RPG game.",
+    "tools": [
+      "Java"
+    ],
+    "liveLink": "#",
+    "repoLink": "https://github.com/OblivionLi/rpg-simulator"
+  },
+  {
+    "category": "JAVA",
+    "title": "Bookstore",
+    "description": "Empowering users to create accounts, manage orders, and share reviews. Explore a diverse range of books—physical, audiobooks, and ebooks. Effortless shopping with a secure Stripe payment system. Admins control app content through a custom CMS.",
+    "tools": [
+      "Java",
+      "Spring Boot",
+      "TypeScript",
+      "Docker",
+      "MySQL"
+    ],
+    "liveLink": "#",
+    "repoLink": "https://github.com/OblivionLi/bookstore"
+  },
+  {
+    "category": "JAVA",
+    "title": "Recipe",
+    "description": "The app lets registered users smoothly manage recipes—add, update, delete. They view their own and others' recipes, applying filters by name or category. Note: Only user-owned recipes editable/deletable.",
+    "tools": [
+      "Java",
+      "Spring Boot",
+      "Spring Security",
+      "Spring Data",
+      "MySQL",
+      "JPA"
+    ],
+    "liveLink": "#",
+    "repoLink": "https://github.com/OblivionLi/recipes"
+  },
+  {
+    "category": "JAVA",
+    "title": "Account Service",
+    "description": "This app's backend manages payroll distribution to employees via endpoints for login, payment retrieval via periods or full list, submission, password updates, and admin tasks. Endpoint access is role-based, with event logs.",
+    "tools": [
+      "Java",
+      "Spring Boot",
+      "Spring Security",
+      "Spring Data",
+      "H2 Database",
+      "JPA"
+    ],
+    "liveLink": "#",
+    "repoLink": "https://github.com/OblivionLi/account-service"
+  },
+  {
+    "category": "JAVA",
+    "title": "Anti Fraud System",
+    "description": "A transaction-validation app detecting unauthorized activities, monitoring IPs, identifying stolen cards, and applying predefined heuristics for approving/denying transactions.",
+    "tools": [
+      "Java",
+      "Spring Boot",
+      "Spring Security",
+      "Spring Data",
+      "H2 Database",
+      "JPA"
+    ],
+    "liveLink": "#",
+    "repoLink": "https://github.com/OblivionLi/anti-fraud-system"
+  },
+  {
+    "category": "JAVA",
+    "title": "Cinema Room REST Service",
+    "description": "A user-friendly REST app for cinema room management. Buy/refund seats, access cinema stats (income, seats). Secure endpoints with simple authorization.",
+    "tools": [
+      "Java",
+      "Spring Boot"
+    ],
+    "liveLink": "#",
+    "repoLink": "https://github.com/OblivionLi/cinema-room-rest-service"
+  },
+  {
+    "category": "JAVA",
+    "title": "Contacts",
+    "description": "An intuitive phonebook system for adding, editing, and removing contacts (individuals/organizations). Displays, counts, and searches records with field details. Includes phone number validation.",
+    "tools": [
+      "Java",
+      "Streams"
+    ],
+    "liveLink": "#",
+    "repoLink": "https://github.com/OblivionLi/contacts"
+  },
+  {
+    "category": "JAVA",
+    "title": "Sorting Tool",
+    "description": "Sort numbers/lines/words by command-line arguments with input from files or users. There are 4 command-line arguments to sort: -dataType (long, word, line); -sortingType (natural, byCount); -inputFile (name of file); -outputFile (name of file).",
+    "tools": [
+      "Java"
+    ],
+    "liveLink": "#",
+    "repoLink": "https://github.com/OblivionLi/sorting-tool"
+  },
+  {
+    "category": "JAVA",
+    "title": "Car Sharing",
+    "description": "Car-sharing is becoming a more and more popular green alternative to owning a car. This app demonstrates this service by allowing companies to rent their vehicles to customers. Companies, customers, cars can be added in the database and they are handled with relationships between them.",
+    "tools": [
+      "Java",
+      "H2 Database",
+      "JDBC"
+    ],
+    "liveLink": "#",
+    "repoLink": "https://github.com/OblivionLi/car-sharing"
+  },
+  {
+    "category": "JAVA",
+    "title": "Meal Planner",
+    "description": "The meal planner app lets users easily add meals and ingredients, stored in a database with a visually appealing display. It categorizes meals by type for each day, shows the plan, and exports a shopping list with all necessary ingredients to a text file.",
+    "tools": [
+      "Java",
+      "PostgreSQL",
+      "JDBC"
+    ],
+    "liveLink": "#",
+    "repoLink": "https://github.com/OblivionLi/meal-planner"
+  },
+  {
+    "category": "JAVA",
+    "title": "Learning Progress Tracker",
+    "description": "This app monitors student progress in multiple courses. It awards certificates when students complete courses. It provides course statistics and tracks individual progress.",
+    "tools": [
+      "Java",
+      "JUnit 5"
+    ],
+    "liveLink": "#",
+    "repoLink": "https://github.com/OblivionLi/learning-progress-tracker"
+  },
+  {
+    "category": "JAVA",
+    "title": "Simple Search Engine",
+    "description": "The application is a straightforward search engine that looks for words, characters, and other data from a file. It employs an inverted index data structure to enhance its performance. The application showcases various algorithms for searching specific terms, utilizing three distinct strategies (ALL, ANY, NONE).",
+    "tools": [
+      "Java"
+    ],
+    "liveLink": "#",
+    "repoLink": "https://github.com/OblivionLi/simple-search-engine"
+  },
+  {
+    "category": "JAVA",
+    "title": "Desktop Connect Four",
+    "description": "Connect Four is a classic board game where two players take turns dropping colored discs into a grid. The objective is to be the first to connect four of your own discs in a row, either horizontally, vertically, or diagonally.",
+    "tools": [
+      "Java",
+      "Java Swing"
+    ],
+    "liveLink": "#",
+    "repoLink": "https://github.com/OblivionLi/desktop-connect-four"
+  },
+  {
+    "category": "JAVA",
+    "title": "Smart Calculator",
+    "description": "A smart calculator that calculates the results of basic arithmetic expressions, taking into account the order of operations, where parentheses have the highest priority, followed by exponentiation, multiplication and division, and finally addition and subtraction.",
+    "tools": [
+      "Java"
+    ],
+    "liveLink": "#",
+    "repoLink": "https://github.com/OblivionLi/smart-calculator"
+  },
+  {
+    "category": "JAVA",
+    "title": "Budget Manager",
+    "description": "Tracks your purchases and income and also provides you an option to save or load them from a file. It also provides you a way to sort your purchases.",
+    "tools": [
+      "Java"
+    ],
+    "liveLink": "#",
+    "repoLink": "https://github.com/OblivionLi/budget-manager"
+  },
+  {
+    "category": "JAVA",
+    "title": "Music Advisor",
+    "description": "Authenticate and authorize into the Spotify app and return data (like playlists/category playlists/new releases and more) using Spotify API.",
+    "tools": [
+      "Java",
+      "Spotify API"
+    ],
+    "liveLink": "#",
+    "repoLink": "https://github.com/OblivionLi/music-advisor"
+  },
+  {
+    "category": "JAVA",
+    "title": "Flashcards",
+    "description": "Flashcards is a game where users are presented with terms and definitions on separate sides of a card, and they have to recall the correct definition for each term. Incorrect answers are saved as mistakes, and all user interactions are logged in file records.",
+    "tools": [
+      "Java"
+    ],
+    "liveLink": "#",
+    "repoLink": "https://github.com/OblivionLi/flashcards"
+  },
+  {
+    "category": "JAVA",
+    "title": "Tic Tac Toe",
+    "description": "A classic game of tic tac toe with multiple game modes and difficulties. There are 3 computer difficulties (easy-medium-hard) and the game allow a user-user, user-cpu, cpu-cpu play modes.",
+    "tools": [
+      "Java"
+    ],
+    "liveLink": "#",
+    "repoLink": "https://github.com/OblivionLi/tic-tac-toe"
+  },
+  {
+    "category": "JAVA",
+    "title": "Coffee Machine",
+    "description": "A simple coffee machine (with 3 variants at the moment - latte/cappuccino/espresso) with an interface that can display the remaining ingredients, filling the machine with ingredients, buying coffee and taking all the stored money.",
+    "tools": [
+      "Java"
+    ],
+    "liveLink": "#",
+    "repoLink": "https://github.com/OblivionLi/coffee-machine"
+  },
+  {
+    "category": "JAVA",
+    "title": "Number Base Converter",
+    "description": "This small app is converting numbers from any given source base to any target base. As there are 26 Latin letters and 10 digits, the maximum base is 26 + 10 = 36. So, the target and source base will be between 2 and 36.",
+    "tools": [
+      "Java"
+    ],
+    "liveLink": "#",
+    "repoLink": "https://github.com/OblivionLi/number-base-converter"
+  },
+  {
+    "category": "JAVA",
+    "title": "Rock Paper Shotgun",
+    "description": "Play the classic game rock-paper-scissors but on steroids (3 classic gestures rock-paper-scissors + 11 more) against a computer player.",
+    "tools": [
+      "Java"
+    ],
+    "liveLink": "#",
+    "repoLink": "https://github.com/OblivionLi/rock-paper-shotgun"
+  },
+  {
+    "category": "JAVA",
+    "title": "Amazing Numbers",
+    "description": "A simple program that shows properties for a given number or until a number has a property N times.",
+    "tools": [
+      "Java"
+    ],
+    "liveLink": "#",
+    "repoLink": "https://github.com/OblivionLi/amazing-numbers"
+  },
+  {
+    "category": "JAVA",
+    "title": "Chuck Norris Cipher Encoder",
+    "description": "A simple encoder that takes a string as input > converts to binary > then converts the binary string to chuck norris unary code > then back to binary > and to the original readable input string.",
+    "tools": [
+      "Java"
+    ],
+    "liveLink": "#",
+    "repoLink": "https://github.com/OblivionLi/chuck-norris-cipher-encoder"
+  },
+  {
+    "category": "JAVA",
+    "title": "Cinema Room Manager",
+    "description": "The program prompts the user to provide a number of rows and seats that will create the cinema room and then the user can choose a number of options to manipulate the room/show details about it.",
+    "tools": [
+      "Java"
+    ],
+    "liveLink": "#",
+    "repoLink": "https://github.com/OblivionLi/cinema-room-manager"
+  },
+  {
+    "category": "PHP",
+    "title": "Origami",
+    "description": "Application to sell handmade origami figures. It contains everything that is needed: a CMS (built from scratch) where admins can manipulate the data presented on the front end; a full authentification and authorization (roles/permissions); cart system and stripe payment. Its also an improved variant of the \"Shop\" project.",
+    "tools": [
+      "PHP",
+      "Laravel",
+      "JavaScript",
+      "React",
+      "React-Redux",
+      "SASS",
+      "Stripe",
+      "Material UI (v4)",
+      "MySQL"
+    ],
+    "liveLink": "https://www.youtube.com/watch?v=WrzorrncrHE",
+    "repoLink": "https://github.com/OblivionLi/origami"
+  },
+  {
+    "category": "PHP",
+    "title": "MCFree",
+    "description": "Website was created for a minecraft community server for handling content, updates, bugs and more.. Also containing a shop section using cart functionality and a CMS built from scratch where admins can manage everything on the website.",
+    "tools": [
+      "PHP",
+      "Laravel",
+      "JavaScript",
+      "React",
+      "React-Redux",
+      "SASS",
+      "Stripe",
+      "Material UI (v4)",
+      "MySQL"
+    ],
+    "liveLink": "#",
+    "repoLink": "https://github.com/OblivionLi/mc-platf"
+  },
+  {
+    "category": "PHP",
+    "title": "Shop",
+    "description": "This is a project where users can navigate through it choosing clothes then buying them through STRIPE payment method. It also contains a CMS, Cart System, Review and Rating System built from scratch. If you want to know more check the source code below or the yt video.",
+    "tools": [
+      "PHP",
+      "Laravel",
+      "JavaScript",
+      "React",
+      "React-Redux",
+      "SASS",
+      "Stripe",
+      "Material UI (v4)",
+      "MySQL"
+    ],
+    "liveLink": "https://www.youtube.com/watch?v=wymmusy0T3Y",
+    "repoLink": "https://github.com/OblivionLi/shop"
+  },
+  {
+    "category": "PHP",
+    "title": "Novel Heaven",
+    "description": "Website where the administrator can upload books/novels (and any other kind of article) chapters. The administrator can manage all the content (including user management) from inside the private CMS built from scratch. The app contains the authentification & authorization with roles & permissions.",
+    "tools": [
+      "PHP",
+      "Laravel",
+      "JavaScript",
+      "JQuery",
+      "Bootstrap",
+      "MySQL"
+    ],
+    "liveLink": "https://www.youtube.com/watch?v=tAQu4-Tr_ac",
+    "repoLink": "https://github.com/OblivionLi/novel-heaven"
+  },
+  {
+    "category": "PHP",
+    "title": "JSON Manipulation",
+    "description": "A simple project that manipulates (filter/sort/search/paginate) data from an external API.",
+    "tools": [
+      "React",
+      "React-Redux",
+      "Axios",
+      "CSS"
+    ],
+    "liveLink": "https://www.youtube.com/watch?v=LddjKrjw7eM",
+    "repoLink": "https://github.com/OblivionLi/filterjson"
+  },
+  {
+    "category": "PHP",
+    "title": "Musica",
+    "description": "Website represents a record label that registers an album with it's artists, groups, songs and more. Also the app can display all data for the user to search through and check for albums. Contains a private CMS built from scratch for admins.",
+    "tools": [
+      "PHP",
+      "HTML",
+      "CSS",
+      "MySQL"
+    ],
+    "liveLink": "https://www.youtube.com/watch?v=fo2Uq8H8eYA",
+    "repoLink": "https://github.com/OblivionLi/musica"
+  },
+  {
+    "category": "PHP",
+    "title": "Health Tracker",
+    "description": "Website that tracks your health by measuring your BMI (including a complete auth. implementation i.e. register, login, password forgot, reset) and also calculates the water intake based on your BMI.",
+    "tools": [
+      "PHP",
+      "JavaScript",
+      "Bootstrap",
+      "MySQL"
+    ],
+    "liveLink": "https://www.youtube.com/watch?v=pSm9_6HRiAA",
+    "repoLink": "https://github.com/OblivionLi/health-tracker"
+  },
+  {
+    "category": "PHP",
+    "title": "Search Engine",
+    "description": "A search-engine website that crawls data from a given link (i.e. wiki), store those links in the database, then display and redirect to the original links. Works as google images too.",
+    "tools": [
+      "PHP",
+      "JavaScript",
+      "Axios",
+      "MySQL"
+    ],
+    "liveLink": "https://www.youtube.com/watch?v=6d8KD5eaOOM",
+    "repoLink": "https://github.com/OblivionLi/search-engine"
+  },
+  {
+    "category": "PHP",
+    "title": "Currency Grabber",
+    "description": "A simple currency grabber that takes data from a bank API and displays it into a table where it can also be saved inside a database by pressing a button.",
+    "tools": [
+      "PHP",
+      "MySQL"
+    ],
+    "liveLink": "https://www.youtube.com/watch?v=DvgA9qCro_o",
+    "repoLink": "https://github.com/OblivionLi/exchange-currency-grabber"
+  },
+  {
+    "category": "C++",
+    "title": "Island of Echoes",
+    "description": "Assume the role of a research scientist continuing a family legacy to investigate a mysterious island that emits a strange, anomalous energy. This survival-exploration game challenges players to navigate a hostile environment where the island itself acts as a defense mechanism, disabling all long-range communication and repelling aircraft. The mission is to uncover the secrets of the island's power source while completely cut off from the outside world. <br/><br/><b>TBA: Released first on Steam.</b>",
+    "tools": [
+      "C++",
+      "Unreal Engine 5.*",
+      "Blender",
+      "Substance Painter",
+      "Inkscape",
+      "Gaea (QuadSpinner)"
+    ],
+    "liveLink": "&",
+    "repoLink": "https://www.google.com"
+  }
+]

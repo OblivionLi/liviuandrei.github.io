@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Liviu G. Andrei | Software Engineer</title>
+    <link rel="icon" href="/assets/icons/favicon.png">
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700;800&display=swap"
+          rel="stylesheet">
+</head>
+<body>
+
+<div class="aurora-background">
+    <div class="aurora-blob"></div>
+    <div class="aurora-blob"></div>
+    <div class="aurora-blob"></div>
+</div>
+
+<div class="container">
+    <!-- HERO SECTION -->
+    <header class="hero">
+        <h1>Liviu G. Andrei</h1>
+        <h2>SOFTWARE ENGINEER | FULL-STACK DEVELOPER</h2>
+        <p>Passionate software engineer dedicated to crafting innovative solutions that optimize performance, enhance
+            user experiences and drive business growth.</p>
+        <button class="btn btn-primary" id="hero-contact-btn">CONTACT ME</button>
+    </header>
+
+    <div class="section-divider"></div>
+
+    <!-- MAIN CONTENT -->
+    <main class="main-content">
+        <!-- LEFT NAVIGATION -->
+        <nav class="categories-nav">
+            <h3>CATEGORIES</h3>
+            <ul>
+                <li><a href="#" class="category-link active" data-category="JAVA">JAVA</a></li>
+                <li><a href="#" class="category-link" data-category="PHP">PHP</a></li>
+                <li><a href="#" class="category-link" data-category="C++">C++</a></li>
+            </ul>
+        </nav>
+
+        <!-- RIGHT CONTENT - PROJECTS -->
+        <section class="projects-section">
+            <div class="projects-grid" id="projects-grid">
+                <!-- Project cards will be injected here by JavaScript -->
+            </div>
+            <div class="pagination" id="pagination-container">
+                <!-- Pagination controls will be injected here -->
+            </div>
+        </section>
+    </main>
+
+    <div class="section-divider"></div>
+
+    <!-- ABOUT ME & CONTACT -->
+    <section class="info-section" id="contact-section">
+        <div class="info-container">
+            <div class="about-me">
+                <h3>ABOUT ME</h3>
+                <p>I am a passionate Full-Stack Developer with over 5 years of combined professional and personal
+                    experience in building dynamic software. My professional foundation was built over two years at a
+                    logistics e-commerce company, where I specialized in complex API integrations. I was responsible for
+                    connecting our core platform with a diverse range of third-party services, including online stores,
+                    couriers, and warehouse systems.</p>
+                <p>Taking full ownership of features, from initial implementation to bug resolution, taught me the
+                    importance of writing clean, maintainable code. This drive for learning extends to my personal time,
+                    where I am currently developing a video game from the ground up—handling everything from programming
+                    and systems design to 3D art. This unique blend of experience allows me to approach challenges with
+                    a versatile and practical mindset.</p>
+
+                <h4>Primary Technologies</h4>
+                <div class="skills-container">
+                    <span class="tool-tag tool-php">PHP</span>
+                    <span class="tool-tag tool-laravel">Laravel</span>
+                    <span class="tool-tag tool-java">Java</span>
+                    <span class="tool-tag tool-spring-boot">Spring Boot</span>
+                    <span class="tool-tag tool-c">C++</span>
+                    <span class="tool-tag tool-mysql">MySQL</span>
+                    <span class="tool-tag tool-postgresql">PostgreSQL</span>
+                    <span class="tool-tag tool-typescript">TypeScript</span>
+                    <span class="tool-tag tool-javascript">JavaScript</span>
+                </div>
+
+                <h5>Additional Tools & Frameworks</h5>
+                <div class="skills-container">
+                    <span class="tool-tag tool-react">React</span>
+                    <span class="tool-tag tool-react-redux">React-Redux</span>
+                    <span class="tool-tag tool-docker">Docker</span>
+                    <span class="tool-tag tool-unreal-engine-5">Unreal Engine 5.*</span>
+                    <span class="tool-tag tool-redis">Redis</span>
+                    <span class="tool-tag tool-kafka">Kafka</span>
+                    <span class="tool-tag tool-github-ci-cd-actions">GitHub CI/CD Actions</span>
+                    <span class="tool-tag tool-postman">Postman</span>
+                    <span class="tool-tag tool-blender">Blender</span>
+                    <span class="tool-tag tool-substance-painter">Substance Painter</span>
+                    <span class="tool-tag tool-aws">AWS</span>
+                    <span class="tool-tag tool-crud">CRUD</span>
+                    <span class="tool-tag tool-axios">Axios</span>
+                    <span class="tool-tag tool-bootstrap">Bootstrap</span>
+                    <span class="tool-tag tool-css">CSS</span>
+                    <span class="tool-tag tool-css">HTML</span>
+                    <span class="tool-tag tool-h2-database">H2 Database</span>
+                    <span class="tool-tag tool-jdbc">JDBC</span>
+                    <span class="tool-tag tool-jpa">JPA</span>
+                    <span class="tool-tag tool-jquery">JQuery</span>
+                    <span class="tool-tag tool-junit-5">JUnit 5</span>
+                    <span class="tool-tag tool-material-ui-v4">Material UI</span>
+                    <span class="tool-tag tool-sass">SASS</span>
+                    <span class="tool-tag tool-spotify-api">Spotify API</span>
+                    <span class="tool-tag tool-spring-boot">Spring Boot</span>
+                    <span class="tool-tag tool-spring-data">Spring Data</span>
+                    <span class="tool-tag tool-spring-security">Spring Security</span>
+                </div>
+            </div>
+
+            <div class="info-separator"></div>
+
+            <div class="contact-me">
+                <h3>CONTACT ME</h3>
+                <div class="social-links">
+                    <a href="https://www.linkedin.com/in/liviugandrei/" target="_blank" class="social-icon">
+                        <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none"
+                             stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                            <path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"></path>
+                            <rect x="2" y="9" width="4" height="12"></rect>
+                            <circle cx="4" cy="4" r="2"></circle>
+                        </svg>
+                    </a>
+                    <a href="https://github.com/OblivionLi" target="_blank" class="social-icon">
+                        <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none"
+                             stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                            <path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"></path>
+                        </svg>
+                    </a>
+                </div>
+                <form id="contact-form" data-web3forms-key="b470261d-9637-4a65-ada3-1b766cfb6fe7">
+                    <input type="text" name="name" placeholder="Name" required>
+                    <input type="email" name="email" placeholder="Email" required>
+                    <textarea name="message" placeholder="Message" rows="4" required></textarea>
+                    <div id="form-status"></div>
+                    <button type="submit" class="btn btn-primary">Send Message</button>
+                </form>
+            </div>
+        </div>
+    </section>
+</div>
+
+<script src="index.js"></script>
+<script src="contact.js"></script>
+</body>
+</html>
